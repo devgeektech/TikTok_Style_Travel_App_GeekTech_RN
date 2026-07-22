@@ -1,0 +1,203 @@
+import { IFileType } from "@helpers/s3_upload"
+
+export enum IPostTypes {
+  CREATE_POST_PROGRESS = "[POST] CREATE_POST_PROGRESS",
+  CREATE_POST_SUCCESS = "[POST] CREATE_POST_SUCCESS",
+  CREATE_POST_FAILED = "[POST] CREATE_POST_FAILED",
+  UPDATE_POST_PROGRESS = "[POST] UPDATE_POST_PROGRESS",
+  UPDATE_POST_SUCCESS = "[POST] UPDATE_POST_SUCCESS",
+  UPDATE_POST_FAILED = "[POST] UPDATE_POST_FAILED",
+  FORM_DATA = "[POST] FORM_DATA",
+  SET_POSTS_LOADING = "[POST] SET_POSTS_LOADING",
+  DELETE_POST = "[POST] DELETE_POST",
+  GET_TRENDING_NOW_CONTENT = "[POST] GET_TRENDING_NOW_CONTENT",
+  SET_TRENDING_NOW_PAGE = "[POST] SET_TRENDING_NOW_PAGE",
+  SET_TRENDING_NOW_CONTENT = "[POST] SET_TRENDING_NOW_CONTENT",
+  SET_TRENDING_NOW_LOADING = "[POST] SET_TRENDING_NOW_LOADING",
+  TRENDING_NOW_POST_LIKE_DISLIKE = "[POST] TRENDING_NOW_POST_LIKE_DISLIKE",
+  GET_SOT_PROFILE_CONTENT = "[POST] GET_SPOT_PROFILE_CONTENT",
+  GET_VIDEO_BY_POST_ID = "[POST] GET_VIDEO_BY_POST_ID",
+  SET_SOT_PROFILE_CONTENT = "[POST] SET_SPOT_PROFILE_CONTENT",
+  SET_WISHLIST_POSTS = "[POST] SET_WISHLIST_POSTS",
+  OPTIMIZE_VIDEOS = "OPTIMIZE_VIDEOS",
+  LOAD_MORE_CONTENT = "[POST] LOAD_MORE_CONTENT",
+  SET_MORE_CONTENT = "[POST] SET_MORE_CONTENT",
+  SET_END_REACHED = "[POST] SET_END_REACHED",
+  GET_NEAR_BY_LOCK = "[POST] GET_NEAR_BY_LOCK",
+  SET_NEAR_BY_LOCK = "[POST] SET_NEAR_BY_LOCK",
+  SET_MAP_POST_CONTENT = "[POST] SET_MAP_POST_CONTENT",
+  GET_ACTIVITY_ATTRACTIONS = "GET_ACTIVITY_ATTRACTIONS",
+  SET_ACTIVITY_ATTRACTIONS = "SET_ACTIVITY_ATTRACTIONS",
+  GET_ACTIVITY_CONTENT = "GET_ACTIVITY_CONTENT",
+  SET_ACTIVITY_CONTENT = "SET_ACTIVITY_CONTENT",
+}
+
+export interface IPostData {
+  description: string
+  location: string
+  categories: []
+  file: IFileType
+  start: number
+  end: number
+  mute: boolean
+  trimmed: boolean
+  recommendedLocations: []
+  is_landscape: boolean
+  filter: string
+  attractionsData: any
+}
+
+export interface CREATE_POST_PROGRESS {
+  type: IPostTypes.CREATE_POST_PROGRESS
+  payload
+}
+
+export interface CREATE_POST_SUCCESS {
+  type: IPostTypes.CREATE_POST_SUCCESS
+  payload
+}
+
+export interface CREATE_POST_FAILED {
+  type: IPostTypes.CREATE_POST_FAILED
+}
+
+export interface UPDATE_POST_PROGRESS {
+  type: IPostTypes.UPDATE_POST_PROGRESS
+  payload
+}
+
+export interface UPDATE_POST_SUCCESS {
+  type: IPostTypes.UPDATE_POST_SUCCESS
+  payload
+}
+
+export interface UPDATE_POST_FAILED {
+  type: IPostTypes.UPDATE_POST_FAILED
+}
+
+export interface SET_POST_LOADING {
+  type: IPostTypes.SET_POSTS_LOADING
+  payload
+}
+export interface DELETE_POST {
+  type: IPostTypes.DELETE_POST
+  payload
+}
+export interface GET_TRENDING_NOW_CONTENT {
+  type: IPostTypes.GET_TRENDING_NOW_CONTENT
+  payload
+}
+export interface SET_TRENDING_NOW_CONTENT {
+  type: IPostTypes.SET_TRENDING_NOW_CONTENT
+  payload
+}
+
+export interface SET_TRENDING_NOW_LOADING {
+  type: IPostTypes.SET_TRENDING_NOW_LOADING
+  payload
+}
+export interface TRENDING_NOW_POST_LIKE_DISLIKE {
+  type: IPostTypes.TRENDING_NOW_POST_LIKE_DISLIKE
+  payload
+}
+
+export interface GET_SOT_PROFILE_CONTENT {
+  type: IPostTypes.GET_SOT_PROFILE_CONTENT
+  payload
+}
+
+export interface GET_VIDEO_BY_POST_ID {
+  type: IPostTypes.GET_VIDEO_BY_POST_ID
+  payload
+}
+
+export interface SET_SOT_PROFILE_CONTENT {
+  type: IPostTypes.SET_SOT_PROFILE_CONTENT
+  payload
+}
+export interface SET_WISHLIST_POSTS {
+  type: IPostTypes.SET_WISHLIST_POSTS
+  payload
+}
+
+export interface OPTIMIZE_VIDEOS {
+  type: IPostTypes.OPTIMIZE_VIDEOS
+  payload
+}
+
+export interface SET_TRENDING_NOW_PAGE {
+  type: IPostTypes.SET_TRENDING_NOW_PAGE
+  payload
+}
+
+export interface LOAD_MORE_CONTENT {
+  type: IPostTypes.LOAD_MORE_CONTENT
+  payload
+}
+export interface SET_MORE_CONTENT {
+  type: IPostTypes.SET_MORE_CONTENT
+  payload
+}
+export interface SET_END_REACHED {
+  type: IPostTypes.SET_END_REACHED
+  payload
+}
+export interface SET_NEAR_BY_LOCK {
+  type: IPostTypes.SET_NEAR_BY_LOCK
+  payload
+}
+export interface GET_NEAR_BY_LOCK {
+  type: IPostTypes.GET_NEAR_BY_LOCK
+}
+
+export interface SET_MAP_POST_CONTENT {
+  type: IPostTypes.SET_MAP_POST_CONTENT
+}
+
+export interface GET_ACTIVITY_ATTRACTIONS {
+  type: IPostTypes.GET_ACTIVITY_ATTRACTIONS
+}
+
+export interface SET_ACTIVITY_ATTRACTIONS {
+  type: IPostTypes.SET_ACTIVITY_ATTRACTIONS
+}
+export interface GET_ACTIVITY_CONTENT {
+  type: IPostTypes.GET_ACTIVITY_CONTENT
+  payload
+}
+
+export interface SET_ACTIVITY_CONTENT {
+  type: IPostTypes.SET_ACTIVITY_CONTENT
+  payload
+}
+
+export type Actions =
+  | CREATE_POST_PROGRESS
+  | CREATE_POST_SUCCESS
+  | CREATE_POST_FAILED
+  | UPDATE_POST_PROGRESS
+  | UPDATE_POST_SUCCESS
+  | UPDATE_POST_FAILED
+  | FORM_DATA
+  | SET_POST_LOADING
+  | DELETE_POST
+  | GET_TRENDING_NOW_CONTENT
+  | SET_TRENDING_NOW_CONTENT
+  | SET_TRENDING_NOW_LOADING
+  | TRENDING_NOW_POST_LIKE_DISLIKE
+  | GET_SOT_PROFILE_CONTENT
+  | GET_VIDEO_BY_POST_ID
+  | SET_SOT_PROFILE_CONTENT
+  | SET_WISHLIST_POSTS
+  | OPTIMIZE_VIDEOS
+  | SET_TRENDING_NOW_PAGE
+  | LOAD_MORE_CONTENT
+  | SET_MORE_CONTENT
+  | SET_END_REACHED
+  | SET_NEAR_BY_LOCK
+  | GET_NEAR_BY_LOCK
+  | SET_MAP_POST_CONTENT
+  | GET_ACTIVITY_ATTRACTIONS
+  | SET_ACTIVITY_ATTRACTIONS
+  | GET_ACTIVITY_CONTENT
+  | SET_ACTIVITY_CONTENT

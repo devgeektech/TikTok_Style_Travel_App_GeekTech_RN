@@ -1,0 +1,102 @@
+export enum WishlistTypes {
+  ADD_TO_WISHLIST = "ADD_TO_WISHLIST",
+  ADD_TO_WISHLIST_SUCCESS = "ADD_TO_WISHLIST_SUCCESS",
+  ADD_TO_WISHLIST_FAILED = "ADD_TO_WISHLIST_FAILED",
+  GET_MY_WISHLIST = "GET_MY_WISHLIST",
+  SET_MY_WISHLIST = "SET_MY_WISHLIST",
+  SET_WISHLIST_LOADING = "SET_WISHLIST_LOADING",
+  GET_WISHLIST = "GET_WISHLIST",
+  SET_WISHLIST = "SET_WISHLIST",
+  SET_SEARCH_TEXT = "SET_SEARCH_TEXT",
+  GET_WISHLIST_ALBUMS = "GET_WISHLIST_ALBUMS",
+  SET_WISHLIST_ALBUMS = "SET_WISHLIST_ALBUMS",
+  RESET_WISHLIST_ALBUMS = "RESET_WISHLIST_ALBUMS",
+  DELETE_WISHLIST = "DELETE_WISHLIST",
+  DELETE_WISHLIST_FROM_STORE = "DELETE_WISHLIST_FROM_STORE",
+  SET_MAP_DETAIL = "SET_MAP_DETAIL",
+  GET_MAP_DETAIL = "GET_MAP_DETAIL",
+}
+
+export interface ADD_TO_WISHLIST {
+  type: WishlistTypes.ADD_TO_WISHLIST
+  payload
+}
+export interface ADD_TO_WISHLIST_SUCCESS {
+  type: WishlistTypes.ADD_TO_WISHLIST_SUCCESS
+  payload
+}
+export interface ADD_TO_WISHLIST_FAILED {
+  type: WishlistTypes.ADD_TO_WISHLIST_FAILED
+}
+
+export interface GET_MY_WISHLIST {
+  type: WishlistTypes.GET_MY_WISHLIST
+}
+export interface SET_MY_WISHLIST {
+  type: WishlistTypes.SET_MY_WISHLIST
+  payload
+}
+export interface SET_WISHLIST_LOADING {
+  type: WishlistTypes.SET_WISHLIST_LOADING
+  payload
+}
+
+export interface GET_WISHLIST {
+  type: WishlistTypes.GET_WISHLIST
+}
+export interface SET_WISHLIST {
+  type: WishlistTypes.SET_WISHLIST
+  payload
+}
+
+export interface SET_SEARCH_TEXT {
+  type: WishlistTypes.SET_SEARCH_TEXT
+  payload
+}
+
+export interface GET_WISHLIST_ALBUMS {
+  type: WishlistTypes.GET_WISHLIST_ALBUMS
+  payload
+}
+export interface SET_WISHLIST_ALBUMS {
+  type: WishlistTypes.SET_WISHLIST_ALBUMS
+  payload
+}
+export interface RESET_WISHLIST_ALBUMS {
+  type: WishlistTypes.RESET_WISHLIST_ALBUMS
+}
+
+export interface DELETE_WISHLIST {
+  type: WishlistTypes.DELETE_WISHLIST
+  payload
+}
+export interface DELETE_WISHLIST_FROM_STORE {
+  type: WishlistTypes.DELETE_WISHLIST_FROM_STORE
+  payload
+}
+export interface SET_MAP_DETAIL {
+  type: WishlistTypes.SET_MAP_DETAIL
+  payload
+}
+export interface GET_MAP_DETAIL {
+  type: WishlistTypes.GET_MAP_DETAIL
+  payload
+}
+
+export type Actions =
+  | ADD_TO_WISHLIST
+  | ADD_TO_WISHLIST_SUCCESS
+  | ADD_TO_WISHLIST_FAILED
+  | GET_MY_WISHLIST
+  | SET_MY_WISHLIST
+  | SET_WISHLIST_LOADING
+  | GET_WISHLIST
+  | SET_WISHLIST
+  | SET_SEARCH_TEXT
+  | GET_WISHLIST_ALBUMS
+  | SET_WISHLIST_ALBUMS
+  | RESET_WISHLIST_ALBUMS
+  | DELETE_WISHLIST
+  | DELETE_WISHLIST_FROM_STORE
+  | SET_MAP_DETAIL
+  | GET_MAP_DETAIL
